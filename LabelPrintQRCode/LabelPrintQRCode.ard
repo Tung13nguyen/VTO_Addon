@@ -1,0 +1,591 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AddOnRegData xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" SlientInstallation="No" SlientUpgrade="No" Partnernmsp="NECVN" SchemaVersion="3.0" Type="" MultipleVersion="false" OnDemand="" OnPremise="" ExtName="LabelPrintQRCode V1.4" ExtVersion="1.4" Contdata="" Partner="NEC Vietnam" DBType="MSSQL" ClientType="A">
+  <Validity>
+    <SBOCompatibility>
+      <Version From="" To="" />
+    </SBOCompatibility>
+  </Validity>
+  <Configuration>
+    <Repository>
+      <Properties />
+    </Repository>
+    <Deployment>
+      <Properties />
+    </Deployment>
+    <Assignment>
+      <Properties />
+    </Assignment>
+  </Configuration>
+  <Addons>
+    <Addon Name="" Group="" ForceFlag="" Visible="" AutoAssign="" SelfUpgrd="">
+      <x86 AddonExe="D:\Projects\SAP\VTO\SVN\branches\VTO_Addon\LabelPrintQRCode\LabelPrintQRCode\bin\Release\LabelPrintQRCode.exe" AddonSig="">
+        <Installation>
+          <Files>
+            <File FileName="BouncyCastle.Crypto.dll">
+              <Actions />
+            </File>
+            <File FileName="BouncyCastle.Crypto.xml">
+              <Actions />
+            </File>
+            <File FileName="Csv.dll">
+              <Actions />
+            </File>
+            <File FileName="Csv.xml">
+              <Actions />
+            </File>
+            <File FileName="FluentFTP.dll">
+              <Actions />
+            </File>
+            <File FileName="FluentFTP.xml">
+              <Actions />
+            </File>
+            <File FileName="LabelPrintQRCode.b1s">
+              <Actions />
+            </File>
+            <File FileName="LabelPrintQRCode.exe">
+              <Actions />
+            </File>
+            <File FileName="LabelPrintQRCode.exe.config">
+              <Actions />
+            </File>
+            <File FileName="LabelPrintQRCode.pdb">
+              <Actions />
+            </File>
+            <File FileName="Microsoft.Bcl.AsyncInterfaces.dll">
+              <Actions />
+            </File>
+            <File FileName="Microsoft.Bcl.AsyncInterfaces.xml">
+              <Actions />
+            </File>
+            <File FileName="Microsoft.Extensions.DependencyModel.dll">
+              <Actions />
+            </File>
+            <File FileName="Microsoft.Extensions.DependencyModel.xml">
+              <Actions />
+            </File>
+            <File FileName="Newtonsoft.Json.dll">
+              <Actions />
+            </File>
+            <File FileName="Newtonsoft.Json.xml">
+              <Actions />
+            </File>
+            <File FileName="SAPBusinessOneSDK.dll">
+              <Actions />
+            </File>
+            <File FileName="SdkApi.Core.dll">
+              <Actions />
+            </File>
+            <File FileName="SdkApi.Core.pdb">
+              <Actions />
+            </File>
+            <File FileName="SdkApi.Core.xml">
+              <Actions />
+            </File>
+            <File FileName="SdkApi.Desktop.dll">
+              <Actions />
+            </File>
+            <File FileName="SdkApi.Desktop.pdb">
+              <Actions />
+            </File>
+            <File FileName="SdkApi.Desktop.Usb.dll">
+              <Actions />
+            </File>
+            <File FileName="SdkApi.Desktop.xml">
+              <Actions />
+            </File>
+            <File FileName="SharpSnmpLib.dll">
+              <Actions />
+            </File>
+            <File FileName="System.Buffers.dll">
+              <Actions />
+            </File>
+            <File FileName="System.Buffers.xml">
+              <Actions />
+            </File>
+            <File FileName="System.Memory.dll">
+              <Actions />
+            </File>
+            <File FileName="System.Memory.xml">
+              <Actions />
+            </File>
+            <File FileName="System.Numerics.Vectors.dll">
+              <Actions />
+            </File>
+            <File FileName="System.Numerics.Vectors.xml">
+              <Actions />
+            </File>
+            <File FileName="System.Runtime.CompilerServices.Unsafe.dll">
+              <Actions />
+            </File>
+            <File FileName="System.Runtime.CompilerServices.Unsafe.xml">
+              <Actions />
+            </File>
+            <File FileName="System.Text.Encodings.Web.dll">
+              <Actions />
+            </File>
+            <File FileName="System.Text.Encodings.Web.xml">
+              <Actions />
+            </File>
+            <File FileName="System.Text.Json.dll">
+              <Actions />
+            </File>
+            <File FileName="System.Text.Json.xml">
+              <Actions />
+            </File>
+            <File FileName="System.Threading.Tasks.Extensions.dll">
+              <Actions />
+            </File>
+            <File FileName="System.Threading.Tasks.Extensions.xml">
+              <Actions />
+            </File>
+            <File FileName="System.ValueTuple.dll">
+              <Actions />
+            </File>
+            <File FileName="System.ValueTuple.xml">
+              <Actions />
+            </File>
+            <File FileName="ZebraPrinterSdk.dll">
+              <Actions />
+            </File>
+            <File FileName="ZebraPrinterSdk.pdb">
+              <Actions />
+            </File>
+            <File FileName="ZebraPrinterSdk.xml">
+              <Actions />
+            </File>
+            <File FileName="Templates\QRCodeLabel.txt">
+              <Actions />
+            </File>
+          </Files>
+        </Installation>
+        <Uninstallation>
+          <Files>
+            <File FileName="BouncyCastle.Crypto.dll">
+              <Actions />
+            </File>
+            <File FileName="BouncyCastle.Crypto.xml">
+              <Actions />
+            </File>
+            <File FileName="Csv.dll">
+              <Actions />
+            </File>
+            <File FileName="Csv.xml">
+              <Actions />
+            </File>
+            <File FileName="FluentFTP.dll">
+              <Actions />
+            </File>
+            <File FileName="FluentFTP.xml">
+              <Actions />
+            </File>
+            <File FileName="LabelPrintQRCode.b1s">
+              <Actions />
+            </File>
+            <File FileName="LabelPrintQRCode.exe">
+              <Actions />
+            </File>
+            <File FileName="LabelPrintQRCode.exe.config">
+              <Actions />
+            </File>
+            <File FileName="LabelPrintQRCode.pdb">
+              <Actions />
+            </File>
+            <File FileName="Microsoft.Bcl.AsyncInterfaces.dll">
+              <Actions />
+            </File>
+            <File FileName="Microsoft.Bcl.AsyncInterfaces.xml">
+              <Actions />
+            </File>
+            <File FileName="Microsoft.Extensions.DependencyModel.dll">
+              <Actions />
+            </File>
+            <File FileName="Microsoft.Extensions.DependencyModel.xml">
+              <Actions />
+            </File>
+            <File FileName="Newtonsoft.Json.dll">
+              <Actions />
+            </File>
+            <File FileName="Newtonsoft.Json.xml">
+              <Actions />
+            </File>
+            <File FileName="SAPBusinessOneSDK.dll">
+              <Actions />
+            </File>
+            <File FileName="SdkApi.Core.dll">
+              <Actions />
+            </File>
+            <File FileName="SdkApi.Core.pdb">
+              <Actions />
+            </File>
+            <File FileName="SdkApi.Core.xml">
+              <Actions />
+            </File>
+            <File FileName="SdkApi.Desktop.dll">
+              <Actions />
+            </File>
+            <File FileName="SdkApi.Desktop.pdb">
+              <Actions />
+            </File>
+            <File FileName="SdkApi.Desktop.Usb.dll">
+              <Actions />
+            </File>
+            <File FileName="SdkApi.Desktop.xml">
+              <Actions />
+            </File>
+            <File FileName="SharpSnmpLib.dll">
+              <Actions />
+            </File>
+            <File FileName="System.Buffers.dll">
+              <Actions />
+            </File>
+            <File FileName="System.Buffers.xml">
+              <Actions />
+            </File>
+            <File FileName="System.Memory.dll">
+              <Actions />
+            </File>
+            <File FileName="System.Memory.xml">
+              <Actions />
+            </File>
+            <File FileName="System.Numerics.Vectors.dll">
+              <Actions />
+            </File>
+            <File FileName="System.Numerics.Vectors.xml">
+              <Actions />
+            </File>
+            <File FileName="System.Runtime.CompilerServices.Unsafe.dll">
+              <Actions />
+            </File>
+            <File FileName="System.Runtime.CompilerServices.Unsafe.xml">
+              <Actions />
+            </File>
+            <File FileName="System.Text.Encodings.Web.dll">
+              <Actions />
+            </File>
+            <File FileName="System.Text.Encodings.Web.xml">
+              <Actions />
+            </File>
+            <File FileName="System.Text.Json.dll">
+              <Actions />
+            </File>
+            <File FileName="System.Text.Json.xml">
+              <Actions />
+            </File>
+            <File FileName="System.Threading.Tasks.Extensions.dll">
+              <Actions />
+            </File>
+            <File FileName="System.Threading.Tasks.Extensions.xml">
+              <Actions />
+            </File>
+            <File FileName="System.ValueTuple.dll">
+              <Actions />
+            </File>
+            <File FileName="System.ValueTuple.xml">
+              <Actions />
+            </File>
+            <File FileName="ZebraPrinterSdk.dll">
+              <Actions />
+            </File>
+            <File FileName="ZebraPrinterSdk.pdb">
+              <Actions />
+            </File>
+            <File FileName="ZebraPrinterSdk.xml">
+              <Actions />
+            </File>
+            <File FileName="Templates\QRCodeLabel.txt">
+              <Actions />
+            </File>
+          </Files>
+        </Uninstallation>
+      </x86>
+      <x64 AddonExe="D:\Projects\SAP\VTO\SVN\branches\VTO_Addon\LabelPrintQRCode\LabelPrintQRCode\bin\Release\LabelPrintQRCode.exe" AddonSig="">
+        <Installation>
+          <Files>
+            <File FileName="BouncyCastle.Crypto.dll">
+              <Actions />
+            </File>
+            <File FileName="BouncyCastle.Crypto.xml">
+              <Actions />
+            </File>
+            <File FileName="Csv.dll">
+              <Actions />
+            </File>
+            <File FileName="Csv.xml">
+              <Actions />
+            </File>
+            <File FileName="FluentFTP.dll">
+              <Actions />
+            </File>
+            <File FileName="FluentFTP.xml">
+              <Actions />
+            </File>
+            <File FileName="LabelPrintQRCode.b1s">
+              <Actions />
+            </File>
+            <File FileName="LabelPrintQRCode.exe">
+              <Actions />
+            </File>
+            <File FileName="LabelPrintQRCode.exe.config">
+              <Actions />
+            </File>
+            <File FileName="LabelPrintQRCode.pdb">
+              <Actions />
+            </File>
+            <File FileName="Microsoft.Bcl.AsyncInterfaces.dll">
+              <Actions />
+            </File>
+            <File FileName="Microsoft.Bcl.AsyncInterfaces.xml">
+              <Actions />
+            </File>
+            <File FileName="Microsoft.Extensions.DependencyModel.dll">
+              <Actions />
+            </File>
+            <File FileName="Microsoft.Extensions.DependencyModel.xml">
+              <Actions />
+            </File>
+            <File FileName="Newtonsoft.Json.dll">
+              <Actions />
+            </File>
+            <File FileName="Newtonsoft.Json.xml">
+              <Actions />
+            </File>
+            <File FileName="SAPBusinessOneSDK.dll">
+              <Actions />
+            </File>
+            <File FileName="SdkApi.Core.dll">
+              <Actions />
+            </File>
+            <File FileName="SdkApi.Core.pdb">
+              <Actions />
+            </File>
+            <File FileName="SdkApi.Core.xml">
+              <Actions />
+            </File>
+            <File FileName="SdkApi.Desktop.dll">
+              <Actions />
+            </File>
+            <File FileName="SdkApi.Desktop.pdb">
+              <Actions />
+            </File>
+            <File FileName="SdkApi.Desktop.Usb.dll">
+              <Actions />
+            </File>
+            <File FileName="SdkApi.Desktop.xml">
+              <Actions />
+            </File>
+            <File FileName="SharpSnmpLib.dll">
+              <Actions />
+            </File>
+            <File FileName="System.Buffers.dll">
+              <Actions />
+            </File>
+            <File FileName="System.Buffers.xml">
+              <Actions />
+            </File>
+            <File FileName="System.Memory.dll">
+              <Actions />
+            </File>
+            <File FileName="System.Memory.xml">
+              <Actions />
+            </File>
+            <File FileName="System.Numerics.Vectors.dll">
+              <Actions />
+            </File>
+            <File FileName="System.Numerics.Vectors.xml">
+              <Actions />
+            </File>
+            <File FileName="System.Runtime.CompilerServices.Unsafe.dll">
+              <Actions />
+            </File>
+            <File FileName="System.Runtime.CompilerServices.Unsafe.xml">
+              <Actions />
+            </File>
+            <File FileName="System.Text.Encodings.Web.dll">
+              <Actions />
+            </File>
+            <File FileName="System.Text.Encodings.Web.xml">
+              <Actions />
+            </File>
+            <File FileName="System.Text.Json.dll">
+              <Actions />
+            </File>
+            <File FileName="System.Text.Json.xml">
+              <Actions />
+            </File>
+            <File FileName="System.Threading.Tasks.Extensions.dll">
+              <Actions />
+            </File>
+            <File FileName="System.Threading.Tasks.Extensions.xml">
+              <Actions />
+            </File>
+            <File FileName="System.ValueTuple.dll">
+              <Actions />
+            </File>
+            <File FileName="System.ValueTuple.xml">
+              <Actions />
+            </File>
+            <File FileName="ZebraPrinterSdk.dll">
+              <Actions />
+            </File>
+            <File FileName="ZebraPrinterSdk.pdb">
+              <Actions />
+            </File>
+            <File FileName="ZebraPrinterSdk.xml">
+              <Actions />
+            </File>
+            <File FileName="Templates\QRCodeLabel.txt">
+              <Actions />
+            </File>
+          </Files>
+        </Installation>
+        <Uninstallation>
+          <Files>
+            <File FileName="BouncyCastle.Crypto.dll">
+              <Actions />
+            </File>
+            <File FileName="BouncyCastle.Crypto.xml">
+              <Actions />
+            </File>
+            <File FileName="Csv.dll">
+              <Actions />
+            </File>
+            <File FileName="Csv.xml">
+              <Actions />
+            </File>
+            <File FileName="FluentFTP.dll">
+              <Actions />
+            </File>
+            <File FileName="FluentFTP.xml">
+              <Actions />
+            </File>
+            <File FileName="LabelPrintQRCode.b1s">
+              <Actions />
+            </File>
+            <File FileName="LabelPrintQRCode.exe">
+              <Actions />
+            </File>
+            <File FileName="LabelPrintQRCode.exe.config">
+              <Actions />
+            </File>
+            <File FileName="LabelPrintQRCode.pdb">
+              <Actions />
+            </File>
+            <File FileName="Microsoft.Bcl.AsyncInterfaces.dll">
+              <Actions />
+            </File>
+            <File FileName="Microsoft.Bcl.AsyncInterfaces.xml">
+              <Actions />
+            </File>
+            <File FileName="Microsoft.Extensions.DependencyModel.dll">
+              <Actions />
+            </File>
+            <File FileName="Microsoft.Extensions.DependencyModel.xml">
+              <Actions />
+            </File>
+            <File FileName="Newtonsoft.Json.dll">
+              <Actions />
+            </File>
+            <File FileName="Newtonsoft.Json.xml">
+              <Actions />
+            </File>
+            <File FileName="SAPBusinessOneSDK.dll">
+              <Actions />
+            </File>
+            <File FileName="SdkApi.Core.dll">
+              <Actions />
+            </File>
+            <File FileName="SdkApi.Core.pdb">
+              <Actions />
+            </File>
+            <File FileName="SdkApi.Core.xml">
+              <Actions />
+            </File>
+            <File FileName="SdkApi.Desktop.dll">
+              <Actions />
+            </File>
+            <File FileName="SdkApi.Desktop.pdb">
+              <Actions />
+            </File>
+            <File FileName="SdkApi.Desktop.Usb.dll">
+              <Actions />
+            </File>
+            <File FileName="SdkApi.Desktop.xml">
+              <Actions />
+            </File>
+            <File FileName="SharpSnmpLib.dll">
+              <Actions />
+            </File>
+            <File FileName="System.Buffers.dll">
+              <Actions />
+            </File>
+            <File FileName="System.Buffers.xml">
+              <Actions />
+            </File>
+            <File FileName="System.Memory.dll">
+              <Actions />
+            </File>
+            <File FileName="System.Memory.xml">
+              <Actions />
+            </File>
+            <File FileName="System.Numerics.Vectors.dll">
+              <Actions />
+            </File>
+            <File FileName="System.Numerics.Vectors.xml">
+              <Actions />
+            </File>
+            <File FileName="System.Runtime.CompilerServices.Unsafe.dll">
+              <Actions />
+            </File>
+            <File FileName="System.Runtime.CompilerServices.Unsafe.xml">
+              <Actions />
+            </File>
+            <File FileName="System.Text.Encodings.Web.dll">
+              <Actions />
+            </File>
+            <File FileName="System.Text.Encodings.Web.xml">
+              <Actions />
+            </File>
+            <File FileName="System.Text.Json.dll">
+              <Actions />
+            </File>
+            <File FileName="System.Text.Json.xml">
+              <Actions />
+            </File>
+            <File FileName="System.Threading.Tasks.Extensions.dll">
+              <Actions />
+            </File>
+            <File FileName="System.Threading.Tasks.Extensions.xml">
+              <Actions />
+            </File>
+            <File FileName="System.ValueTuple.dll">
+              <Actions />
+            </File>
+            <File FileName="System.ValueTuple.xml">
+              <Actions />
+            </File>
+            <File FileName="ZebraPrinterSdk.dll">
+              <Actions />
+            </File>
+            <File FileName="ZebraPrinterSdk.pdb">
+              <Actions />
+            </File>
+            <File FileName="ZebraPrinterSdk.xml">
+              <Actions />
+            </File>
+            <File FileName="Templates\QRCodeLabel.txt">
+              <Actions />
+            </File>
+          </Files>
+        </Uninstallation>
+      </x64>
+    </Addon>
+  </Addons>
+  <XApps>
+    <XApp Name="" Path="" FileName="" />
+  </XApps>
+  <UDQs>
+    <UDQ udqname="">
+      <Hana FileName="" />
+    </UDQ>
+  </UDQs>
+</AddOnRegData>
